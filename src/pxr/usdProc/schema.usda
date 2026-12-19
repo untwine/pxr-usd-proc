@@ -9,7 +9,7 @@
 over "GLOBAL" (
     customData = {
         string libraryName           = "usdProc"
-        string libraryPath           = "pxr/usd/usdProc"
+        string libraryPath           = "pxr/usdProc"
         dictionary libraryTokens = {
 
         }

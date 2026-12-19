@@ -7,7 +7,7 @@
 #ifndef USDPROC_API_H
 #define USDPROC_API_H
 
-#include "pxr/base/arch/export.h"
+#include <pxr/arch/export.h>
 
 #if defined(PXR_STATIC)
 #   define USDPROC_API
